@@ -1,6 +1,6 @@
 ---
 name: git-workflow-rules
-description: Git 操作规则——分支从最新主干起、只精确 add、提交前看暂存区、统一提交身份与签署
+description: Git 操作规则——分支从最新主干起、只精确 add、提交前看暂存区、统一提交身份与签署、提交信息直白
 metadata:
   type: feedback
 ---
@@ -45,3 +45,9 @@ Signed-off-by: miaobyte <miaobyte.ai@gmail.com>
 `git commit --amend` 默认保留原作者。修订本人旧身份的提交时，用 `--author="miaobyte <miaobyte.ai@gmail.com>"` 更新作者，并替换旧签署行。保留其他贡献者的署名和签署。
 
 用 `git log -1 --format=full` 核对三处身份。`-s` 添加 DCO 签署行，`-S` 用密钥对提交做加密签名。
+
+## 5. 提交信息要直白
+
+miaobyte 习惯用一句话说清楚改了什么。直接写动作和对象，涉及函数、模块或文件时写出具体名称。语言和前缀沿用仓库惯例。
+
+例如，`删除未使用的节点计数器` 比 `优化内部实现` 更容易看懂。标题能说清就只写标题，确有必要时再用正文解释原因或影响。保留签署行。
