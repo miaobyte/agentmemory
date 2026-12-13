@@ -7,6 +7,7 @@
 | 文件 | 内容 |
 |---|---|
 | `engineering-rules.md` | **总纲**。规则优先于控制流、绝对设计美学、全拼独一无二命名、先删后增、禁止注释 |
+| [`git-issue-branch-ci.md`](git-issue-branch-ci.md) | 先建 Issue，再切换到 `feat/<编号>`，提交拉取请求并跟踪持续集成 |
 | `git-workflow-rules.md` | 分支从最新主干起、只精确 add、提交前看暂存区、统一提交身份与签署、提交信息直白 |
 | `build-and-ci-rules.md` | 纯工具链镜像、依赖走网络、CI 网络问题先诊断再改配置 |
 | `numeric-terminology-rules.md` | 数值类型不用 fp16/bf16 缩写，写 float16/e5m10、float16/e7m8 |
@@ -14,7 +15,7 @@
 
 ## 用法
 
-把文件内容放进 agent 的系统提示或项目规则文件（如 `CLAUDE.md`、`.cursorrules`、`AGENTS.md`）。`engineering-rules.md` 是其余两份的上位规则：当具体建议与总纲冲突时，以总纲为准。
+把文件内容放进 agent 的系统提示或项目规则文件（如 `CLAUDE.md`、`.cursorrules`、`AGENTS.md`）。`engineering-rules.md` 是其他规则的上位规则：当具体建议与总纲冲突时，以总纲为准。
 
 ## 边界
 
