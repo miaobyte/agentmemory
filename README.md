@@ -7,8 +7,7 @@
 | 文件 | 内容 |
 |---|---|
 | `engineering-rules.md` | **总纲**。规则优先于控制流、绝对设计美学、全拼独一无二命名、先删后增、禁止注释 |
-| [`git-issue-branch-ci.md`](git-issue-branch-ci.md) | 先建 Issue，再切换到 `feat/<编号>`，提交拉取请求并跟踪持续集成 |
-| `git-workflow-rules.md` | 分支从最新主干起、只精确 add、提交前看暂存区、统一提交身份与签署、提交信息直白 |
+| [`git-issue-branch-rules.md`](git-issue-branch-rules.md) | 从 Issue 建分支、精确暂存、签署提交、推送并跟踪拉取请求与持续集成，合并后自动删除源分支 |
 | `build-and-ci-rules.md` | 纯工具链镜像、依赖走网络、CI 网络问题先诊断再改配置 |
 | `numeric-terminology-rules.md` | 数值类型不用 fp16/bf16 缩写，写 float16/e5m10、float16/e7m8 |
 | `paper-writing-rules.md` | 论文写作硬约束：引用核验、数字溯源、显著性膨胀、七种伪装修辞、AI 披露 |
