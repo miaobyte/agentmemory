@@ -7,6 +7,7 @@
 | 文件 | 内容 |
 |---|---|
 | `engineering-rules.md` | **总纲**。规则优先于控制流、绝对设计美学、全拼独一无二命名、先删后增、禁止注释 |
+| [`agent-task.md`](agent-task.md) | 用 `workspace/task.db` 跟踪问题、用户的规则级裁决和按需开展的基准测试 |
 | [`git-issue-branch-rules.md`](git-issue-branch-rules.md) | 从 Issue 建分支、精确暂存、签署提交、推送并跟踪拉取请求与持续集成，合并后自动删除源分支 |
 | `build-and-ci-rules.md` | 纯工具链镜像、依赖走网络、CI 网络问题先诊断再改配置 |
 | `numeric-terminology-rules.md` | 数值类型不用 fp16/bf16 缩写，写 float16/e5m10、float16/e7m8 |
